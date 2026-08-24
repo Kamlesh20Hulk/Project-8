@@ -6,7 +6,7 @@ from langgraph.graph import StateGraph, START, END
 st.set_page_config(page_title="AI Meeting Notes Analyzer", page_icon="🤖", layout="wide")
 
 # Cloud-ready replacement for the local Ollama model.
-llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0)
+llm = ChatGoogleGenerativeAI(model="gemini-3.6-flash", temperature=0)
 
 class MeetingState(TypedDict):
     transcript: str
